@@ -1,20 +1,20 @@
 {
-  "name": "jsf",
-  "package": "jsf",
-  "version": "1.0.0",
-  "title": "مكتبة jsf — مكتبة jsf للغة APL للغة APL",
-  "description": "مكتبة jsf للغة APL. كلمات عربية للغة APL تلف حزمة jsf.",
-  "entry": "jsf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jsf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jsf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jsf"
+ "name": "jsf",
+ "package": "jsf",
+ "version": "1.0.0",
+ "title": "مكتبة jsf للغة APL",
+ "description": "مكتبة jsf للغة APL. كلمات عربية للغة APL تلف حزمة jsf.",
+ "entry": "jsf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jsf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jsf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jsf"
 }
