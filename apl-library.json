@@ -3,7 +3,7 @@
  "package": "jsf",
  "version": "1.0.0",
  "title": "مكتبة jsf للغة APL",
- "description": "مكتبة jsf للغة APL. كلمات عربية للغة APL تلف حزمة jsf.",
+ "description": "توليد بيانات JSON وهمية من مخطط بأسماء عربية: الإخراج نصًّا ونماذج pydantic.",
  "entry": "jsf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
